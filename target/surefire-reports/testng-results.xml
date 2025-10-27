@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-07T22:13:08 IST" name="Suite" finished-at="2025-09-07T22:13:33 IST" duration-ms="25366">
+    <groups>
+      <group name="regression">
+        <method signature="TC002_LoginIntoApplication.LoginPage()[pri:0, instance:testCase.TC002_LoginIntoApplication@4f5991f6]" name="LoginPage" class="testCase.TC002_LoginIntoApplication"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC001_RegisterIntoApplication.registerPage()[pri:0, instance:testCase.TC001_RegisterIntoApplication@64bce832]" name="registerPage" class="testCase.TC001_RegisterIntoApplication"/>
+      </group> <!-- sanity -->
+      <group name="master">
+        <method signature="TC001_RegisterIntoApplication.registerPage()[pri:0, instance:testCase.TC001_RegisterIntoApplication@64bce832]" name="registerPage" class="testCase.TC001_RegisterIntoApplication"/>
+        <method signature="TC002_LoginIntoApplication.LoginPage()[pri:0, instance:testCase.TC002_LoginIntoApplication@4f5991f6]" name="LoginPage" class="testCase.TC002_LoginIntoApplication"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2025-09-07T22:13:08 IST" name="Test" finished-at="2025-09-07T22:13:33 IST" duration-ms="25366">
+      <class name="testCase.TC001_RegisterIntoApplication">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC001_RegisterIntoApplication@64bce832]" started-at="2025-09-07T22:13:08 IST" name="setUp" finished-at="2025-09-07T22:13:18 IST" duration-ms="9497" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="registerPage()[pri:0, instance:testCase.TC001_RegisterIntoApplication@64bce832]" started-at="2025-09-07T22:13:18 IST" name="registerPage" finished-at="2025-09-07T22:13:25 IST" duration-ms="7434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC001_RegisterIntoApplication@64bce832]" started-at="2025-09-07T22:13:25 IST" name="tearDown" finished-at="2025-09-07T22:13:26 IST" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC001_RegisterIntoApplication -->
+      <class name="testCase.TC002_LoginIntoApplication">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC002_LoginIntoApplication@4f5991f6]" started-at="2025-09-07T22:13:26 IST" name="setUp" finished-at="2025-09-07T22:13:29 IST" duration-ms="3234" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginPage()[pri:0, instance:testCase.TC002_LoginIntoApplication@4f5991f6]" started-at="2025-09-07T22:13:29 IST" name="LoginPage" finished-at="2025-09-07T22:13:33 IST" duration-ms="3862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC002_LoginIntoApplication@4f5991f6]" started-at="2025-09-07T22:13:33 IST" name="tearDown" finished-at="2025-09-07T22:13:33 IST" duration-ms="407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC002_LoginIntoApplication -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
